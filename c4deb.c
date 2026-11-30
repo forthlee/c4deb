@@ -1,6 +1,17 @@
 // c4deb.c - c4 with interactive debugger
-// Based on c4.c by Robert Swierczek
-// Debugger features added on top
+//
+// Based on c4.c, written by Robert Swierczek
+// https://github.com/rswier/c4
+//
+// Modified by forthlee, 2026-04-17 to 2026-04-20: added the interactive
+// source-level debugger.
+// Modifications Copyright (C) 2026 forthlee
+//
+// SPDX-License-Identifier: GPL-2.0-only
+// This program is free software; you can redistribute it and/or modify it
+// under the terms of the GNU General Public License, version 2, as published
+// by the Free Software Foundation. It is distributed WITHOUT ANY WARRANTY.
+// See the LICENSE file.
 
 #include <stdio.h>
 #include <stdlib.h>

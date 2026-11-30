@@ -333,6 +333,13 @@ What you see at the pause:
 From here you can press `c` again to pause after the next call to `next()`, step through
 c4's lexer one token at a time, or set a line breakpoint inside c4.c with `b N`.
 
-## Based on
+## License
 
-[c4](https://github.com/rswier/c4) by Robert Swierczek.
+This project is licensed under the **GNU General Public License, version 2**
+(`GPL-2.0-only`). See [LICENSE](LICENSE).
+
+It is based on [c4](https://github.com/rswier/c4), written by Robert Swierczek
+and published under GPL-2.0.
+
+- `c4.c`: an unmodified copy of c4.
+- `c4deb.c`: derived from `c4.c`, with the interactive debugger added.
